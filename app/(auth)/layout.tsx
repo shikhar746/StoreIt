@@ -6,7 +6,14 @@ const Layout = ({ children }: { children: React.ReactNode }) => {
     <div className="flex min-h-screen">
       <section className="hidden w-1/3 flex-col justify-center gap-8 bg-brand px-10 py-10 text-white lg:flex xl:w-2/5">
         <div className="flex items-center gap-2">
-          <Image src="/assets/icons/logo-full.svg" alt="Logo" width={220} height={80} />
+          <Image
+            src="/assets/icons/logo-full.svg"
+            alt="Logo"
+            width={220}
+            height={80}
+            className="h-auto w-[220px]"
+            priority
+          />
         </div>
 
         <div className="space-y-3">
